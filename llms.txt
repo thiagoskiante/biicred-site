@@ -1,6 +1,6 @@
 # Bicred Correspondente Bancário
 
-> Correspondente bancária em Pinhais/PR especializada em crédito consignado para servidores públicos municipais e estaduais. Simulação gratuita, sem cobrança de taxa antecipada, com atendimento em Pinhais, Curitiba e região metropolitana e em todo o Brasil pelo WhatsApp.
+> Correspondente bancária e administradora de cartões em Pinhais/PR especializada em crédito consignado para servidores públicos municipais e estaduais. Simulação gratuita, sem cobrança de taxa antecipada, com atendimento em Pinhais, Curitiba e região metropolitana e em todo o Brasil pelo WhatsApp.
 
 ## Dados da empresa
 - Razão social: BICRED CORRESPONDENTE BANCARIO LTDA
@@ -19,8 +19,38 @@
 - A Bicred não cobra nenhum valor antecipado para análise ou liberação de crédito. Pedido de pagamento antes da liberação é sinal de golpe.
 - Condições, taxas e aprovação dependem da análise da instituição financeira e do convênio do servidor.
 
+## Atendimento
+- Horário: das 9h às 17h.
+- A Bicred não atende aposentados e pensionistas.
+
+## Convênios
+- ALEGO (Assembleia Legislativa de Goiás): Empréstimo consignado para servidores efetivos e comissionados utilizando a margem disponível.
+- ALRN (Assembleia Legislativa do Rio Grande do Norte): Empréstimo consignado e cartão benefício para servidores efetivos e comissionados utilizando a margem disponível.
+- Prefeitura de Americana: Empréstimo consignado e cartão benefício para servidores efetivos e comissionados utilizando a margem disponível.
+- Prefeitura de Águas Lindas: Empréstimo consignado para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Arapongas: Empréstimo consignado e cartão benefício para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Chapecó: Empréstimo consignado e cartão benefício para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Governo de Goiás: Empréstimo consignado e cartão benefício para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Pinhais: Empréstimo consignado para todos os servidores da prefeitura utilizando a margem disponível.
+- Prefeitura de Ribeirão Preto: Empréstimo consignado e cartão benefício para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Ribeira do Pombal: Empréstimo consignado para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de São José dos Campos: Empréstimo consignado para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de São José dos Pinhais: Empréstimo consignado e cartão benefício para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Saquarema: Empréstimo consignado e cartão benefício para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Colombo: Empréstimo consignado para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Prefeitura de Paiçandu: Empréstimo consignado para servidores efetivos, comissionados e contratados temporários utilizando a margem disponível.
+- Governo do Maranhão: Empréstimo consignado e cartão benefício para servidores efetivos e comissionados utilizando a margem disponível.
+- Prefeitura de Araucária: Cartão benefício para servidores efetivos utilizando a margem disponível.
+- Prefeitura de Belo Horizonte: Cartão benefício para servidores efetivos utilizando a margem disponível.
+- Prefeitura de Campina Grande do Sul: Cartão benefício para servidores efetivos utilizando a margem disponível.
+- Prefeitura de Curitiba: Cartão benefício para servidores utilizando a margem disponível.
+- Prefeitura de Maringá: Cartão benefício para servidores efetivos utilizando a margem disponível.
+
+## Crédito do trabalhador
+Modalidade de crédito destinada a trabalhadores com carteira assinada (CLT), com parcelas descontadas diretamente na folha de pagamento. Consulte as condições disponíveis e os bancos parceiros para realizar sua contratação.
+
 ## Como funciona
-1. O cliente chama no WhatsApp e informa o órgão ou a prefeitura em que trabalha.
+1. No primeiro contato, o cliente informa o órgão ou a prefeitura em que trabalha.
 2. Envia o contracheque atualizado ou o print da margem.
 3. Recebe a simulação com as condições, sem pagar nada antes.
 4. Após a aprovação, o crédito cai direto na conta.
